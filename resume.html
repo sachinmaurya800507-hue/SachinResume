@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Professional Resume Builder</title>
+<style>
+body{background:#e6e6e6;font-family:Arial;}
+.container{width:600px;margin:auto;margin-top:30px;background:white;padding:30px;border-radius:10px;box-shadow:0px 0px 15px gray;}
+input,textarea{width:90%;padding:10px;margin:8px;}
+.photo-box{width:130px;height:140px;border:2px solid black;margin:auto;margin-bottom:15px;text-align:center;line-height:140px;}
+button{padding:10px 20px;margin:10px;}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h2>Professional Resume Builder</h2>
+
+<form action="/resume" method="POST" enctype="multipart/form-data">
+<div class="photo-box">
+Upload Photo<br>
+<input type="file" name="photo">
+</div>
+
+<input name="name" placeholder="Full Name" required>
+<input name="phone" placeholder="Phone Number" required>
+<input name="email" placeholder="Email" required>
+<textarea name="objective" placeholder="Career Objective"></textarea>
+<textarea name="education" placeholder="Education"></textarea>
+<textarea name="skills" placeholder="Skills"></textarea>
+<textarea name="experience" placeholder="Experience"></textarea>
+<textarea name="certification" placeholder="Certifications"></textarea>
+<input name="language" placeholder="Languages">
+<input name="hobbies" placeholder="Hobbies">
+<br>
+<button type="submit">Generate Resume PDF</button>
+</form>
+
+</div>
+</body>
+</html>
